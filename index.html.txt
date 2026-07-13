@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. Saravanan | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+.container{
+    padding:50px 20px;
+    animation:fade 1s ease;
+}
+img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:4px solid white;
+}
+h1{
+    margin:15px 0;
+}
+h2{
+    color:#00d4ff;
+}
+section{
+    margin:30px auto;
+    max-width:600px;
+    background:rgba(255,255,255,.1);
+    padding:20px;
+    border-radius:10px;
+}
+a{
+    color:#00d4ff;
+    text-decoration:none;
+}
+@keyframes fade{
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<img src="https://via.placeholder.com/150" alt="Profile">
+
+<h1>S. Saravanan</h1>
+<h2>Front-End Web Developer</h2>
+
+<section>
+<h3>About Me</h3>
+<p>I build responsive and animated websites using HTML and CSS.</p>
+</section>
+
+<section>
+<h3>Skills</h3>
+<p>HTML • CSS • GitHub • Netlify</p>
+</section>
+
+<section>
+<h3>Projects</h3>
+<p>Animated Web Model</p>
+</section>
+
+<section>
+<h3>Contact</h3>
+<p>Email: your@email.com</p>
+<p>GitHub: <a href="#">github.com/yourusername</a></p>
+<p>Netlify: <a href="#">yourportfolio.netlify.app</a></p>
+</section>
+
+</div>
+
+</body>
+</html>
